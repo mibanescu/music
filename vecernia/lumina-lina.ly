@@ -7,7 +7,7 @@
 \header {
   title = "Lumină lină"
   subtitle = "glasul VIII (Ni)"
-  composer = "După Vecernierul – Anastasimatarul Uniformizat (BOR 2002)"
+  composer = "după Ieromonah Filotei Moroșanu"
   tagline = ##f
 }
 
