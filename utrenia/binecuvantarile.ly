@@ -1,7 +1,8 @@
-\version "2.24.0"
+\version "2.26.0"
 
 \include "localdefines.ly"
 \include "preamble.ly"
+\include "custom-macros.ily"
 
 \header {
   title = "Binecuvântările Învierii"
@@ -31,7 +32,7 @@ global = {
 stihMusic = \relative c'' {
   \global
   \tempo "Moderato" 4 = 96
-  c4 b a g a b c->( d) c b \acciaccatura {e8} d4-> d c b c8->( [ d] c4) \break
+  c4 b a g a b c->( d) c b {\slashedAfterGrace d4-> e8} d4 c b c8->( [ d] c4) \break
   b a g->( a) b b c2-> a2 r4 \bar "|."
 }
 
@@ -246,7 +247,7 @@ troparVMusic = \relative c'' {
   a4 b4 c2 \breathe \break
   e4->( d8[ e8]) d8[( c8])
   b4 c8->[( d8)] c4 b4
-  a4 \acciaccatura { c8 } b4 b4(\acciaccatura { d8 } c4) c4. \breathe \break
+  a4 \slashedAfterGrace b c8 b4(\slashedAfterGrace c) d8 c4. \breathe \break
   g8 a4 b4 c4->( b4) a4 g4 a2 \breathe \break
   a4.->( g8 a4 b4) \breathe c4.->( d8 c4 b) \breathe \textMark \markup{\italic "rall."}
   d4-> c4
@@ -278,18 +279,18 @@ altaSlavaMusic = \relative c'' {
   \global
   \tempo "Andante" 4 = 84
   c4 c4 d8[( e8] d4) c4( b)
-  c4. \break b8 d4-> c
-  \tuplet 3/2 { b8([ c8 d8 }] c8[ b8]) a2
+  c4. b8 d4-> c
+  \tuplet 3/2 { b8([ c8 d8 }] c8[ b8]) a2 \break
   \tuplet 3/2 { c8([ b a}] b[ c] d4)
   c8.([ d16 c8 b])
   a8([ b16 c] a4) a2
   \bar "||" \break
   a4 a \tuplet 3/2 { g8([ b a }] g8[ fis8]) e4 e
   fis8([ g8] f4) g8([ a] g4) a4. \breathe \break
-  a8 d4-> c c d e8([ f e d]) c([ b c d]) c8.([ d16 c8]) b \break
+  a8 d4-> c4 c d e8([ f e d]) c([ b c d]) c8.([ d16 c8]) b \break
   d8->([ c b c]) a4.(b8 c4) d
   c8.([ d16 c8 b]) a([ b16 c] a4) a2 \breathe \break
-  a8.([ b16 a8 g]) a4 b8([ c] b4) c2 c4 c \break b c
+  a8.([ b16 a8 g]) a4 b8([ c] b4) c2 c4 c b c
   \acciaccatura { e8 } d8([ c b c]) a4 \break
   a b c d8([ e] b4 c b) c8.([ d16 c8 b])
   a8([ b16 c] a4) a2 \breathe \break
@@ -352,12 +353,12 @@ troparVIMusic = \relative c'' {
   \global
   a4 a a \acciaccatura { b8 } a4-> g a b
   c4->( d) c4 c c4->( b) a \break
-  b8[( c]) b4->( \acciaccatura { d16 } c4) c2
+  b8[( c]) b4->( \slashedAfterGrace c) d8 c2
   c4 b d->( c) b a c->
   b4 a g a2-> \breathe \break
   g4 a b c-> b c->( d) c d e-> d c b c->( d) c b a b c2-> \breathe \break
   c4 c d-> c \acciaccatura { d8 } c4->( b)
-  a4 b8[( c]) b4->( \acciaccatura { d8 } c4) c c b a g( a) b \break
+  a4 b8[( c]) b4->( \slashedAfterGrace c) d8 c4 c b a g( a) b \break
   b4 c8->([ b8] c4) a2 \breathe
   c2 c4 c b a b c d8->([ e] d4 c b) a2 \break
   g4 g^\markup{\italic "rall."} d'->( c) b8([ c16 d b8 a]) a2. r4 \bar "|."
